@@ -45,7 +45,7 @@
     "arlas-permissions-api": "^28.0.0",
     "arlas-persistence-api": "^28.0.0",
     "arlas-tagger-api": "^28.0.0",
-    "arlas-web-components": "^28.2.0",
+    "arlas-web-components": "^28.3.0-rc.1",
     "arlas-web-contributors": "^28.1.0",
     "cli-color": "^1.2.0",
     "fetch-intercept": "^2.3.1",

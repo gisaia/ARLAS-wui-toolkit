@@ -77,6 +77,7 @@
     "jsonpath": false
   },
   "overrides": {
-    "underscore": "^1.13.8"
+    "underscore": "^1.13.8",
+    "tar": "8.0.2"
   }
 }
