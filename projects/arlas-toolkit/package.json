@@ -41,7 +41,7 @@
     "angular-oauth2-oidc": "^20.0.2",
     "angular-oauth2-oidc-jwks": "^20.0.0",
     "arlas-iam-api": "^28.0.1",
-    "arlas-map": "^28.1.0",
+    "arlas-map": "^28.3.0-rc.1",
     "arlas-permissions-api": "^28.0.0",
     "arlas-persistence-api": "^28.0.0",
     "arlas-tagger-api": "^28.0.0",
