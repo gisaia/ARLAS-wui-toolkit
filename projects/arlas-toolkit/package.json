@@ -9,7 +9,7 @@
     "url": "https://github.com/gisaia/ARLAS-wui-toolkit.git"
   },
   "publishConfig": {
-    "tag": "28.2.x"
+    "tag": "28.3.x"
   },
   "peerDependencies": {
     "@angular/animations": "^21.2.6",
@@ -41,11 +41,11 @@
     "angular-oauth2-oidc": "^20.0.2",
     "angular-oauth2-oidc-jwks": "^20.0.0",
     "arlas-iam-api": "^28.0.1",
-    "arlas-map": "^28.3.0-rc.1",
+    "arlas-map": "^28.3.3",
     "arlas-permissions-api": "^28.0.0",
     "arlas-persistence-api": "^28.0.0",
     "arlas-tagger-api": "^28.0.0",
-    "arlas-web-components": "^28.3.0-rc.1",
+    "arlas-web-components": "^28.3.3",
     "arlas-web-contributors": "^28.1.0",
     "cli-color": "^1.2.0",
     "fetch-intercept": "^2.3.1",
